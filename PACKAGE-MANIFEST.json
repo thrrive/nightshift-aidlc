@@ -6,7 +6,7 @@
     },
     {
       "path": ".claude-plugin/marketplace.json",
-      "sha256": "8c320b34c5599a5aa3aaf076fe7f1f38610e9f25b2204bcf05c92ab8f549e560"
+      "sha256": "f9c7e391cf1247f37f6b7fc181455347dc5aa9fd27478479f54395e2007b7d70"
     },
     {
       "path": ".github/workflows/package.yml",
@@ -18,7 +18,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "51cfd2511238d9bd7108c5fe147062462690acb735d3d831edab0e91ee6c6bd2"
+      "sha256": "1135edab937dc4ceffed425c79de93d16c51ac74d8ba70ad6b5aa859e755c877"
     },
     {
       "path": "COMPATIBILITY.md",
@@ -34,7 +34,7 @@
     },
     {
       "path": "INSTALL.md",
-      "sha256": "38961ecdcf4f55ac156d93dfa9fec513399a704aa2ba49166e0d5b4e3203731c"
+      "sha256": "29fc29b5f70da018cf0fc8463843c674f5947594fc98791dd576ee907e9a696c"
     },
     {
       "path": "LICENSE",
@@ -46,7 +46,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "dc300949ceaf63418ea47cd15f343e3e083ea1cd607f39bb72b25432bc7f631a"
+      "sha256": "7784520bfba26e652dc5015f18da3d65853a1cd5b7c078888c05fe6517a488e5"
     },
     {
       "path": "SECURITY.md",
@@ -122,19 +122,19 @@
     },
     {
       "path": "docs/review-contract.md",
-      "sha256": "3f626aad2bd4a0b30d7b8fe42a9664f3e416c0912a94689f102d3ea6b8d65db7"
+      "sha256": "71d6081ef69b2ec93aa52b734ee55ec2c32fcd8f7410aea17283e01ed7e1b13b"
     },
     {
       "path": "plugins/nightshift/.claude-plugin/plugin.json",
-      "sha256": "a34d1d069b7683c87d27c079234a3fd2307dc9db27e0bdb73d6dbe8bf27aac7c"
+      "sha256": "c16a70dcf34fb70cdf52259ed2302e52bcab6579d49991c25dea2c2d0f6ed63f"
     },
     {
       "path": "plugins/nightshift/.codex-plugin/plugin.json",
-      "sha256": "18bbf78f03ab5b2ac0c6475c4cc9ece0bf498d177edf23e6eedcfcc624316910"
+      "sha256": "997fecdba246da9789a4ec2228eb53bd8b969178e0d3a5a02954645fceba9ea6"
     },
     {
       "path": "plugins/nightshift/CHANGELOG.md",
-      "sha256": "51cfd2511238d9bd7108c5fe147062462690acb735d3d831edab0e91ee6c6bd2"
+      "sha256": "1135edab937dc4ceffed425c79de93d16c51ac74d8ba70ad6b5aa859e755c877"
     },
     {
       "path": "plugins/nightshift/COMPATIBILITY.md",
@@ -150,7 +150,7 @@
     },
     {
       "path": "plugins/nightshift/INSTALL.md",
-      "sha256": "38961ecdcf4f55ac156d93dfa9fec513399a704aa2ba49166e0d5b4e3203731c"
+      "sha256": "29fc29b5f70da018cf0fc8463843c674f5947594fc98791dd576ee907e9a696c"
     },
     {
       "path": "plugins/nightshift/LICENSE",
@@ -162,7 +162,7 @@
     },
     {
       "path": "plugins/nightshift/README.md",
-      "sha256": "dc300949ceaf63418ea47cd15f343e3e083ea1cd607f39bb72b25432bc7f631a"
+      "sha256": "7784520bfba26e652dc5015f18da3d65853a1cd5b7c078888c05fe6517a488e5"
     },
     {
       "path": "plugins/nightshift/SECURITY.md",
@@ -242,7 +242,7 @@
     },
     {
       "path": "plugins/nightshift/docs/review-contract.md",
-      "sha256": "4b9c3ba901ceccf07d15ad226742658daa2dd297c267b254471a4cc14e629211"
+      "sha256": "9d25bedcfebf366cf80179e890736073252cb1f5888c887132d5c031537ab755"
     },
     {
       "path": "plugins/nightshift/evals/build-verification-rewind/graders/criteria.md",
@@ -390,7 +390,7 @@
     },
     {
       "path": "plugins/nightshift/schemas/aidlc/v1/review.schema.json",
-      "sha256": "0f915173ae28911150269af80ac51e3ea8b6250eebdd576482a2386b9692a634"
+      "sha256": "9002333381c6b1598c2cf292460754fca6881bfadfd85ff4f0551ac5218678e3"
     },
     {
       "path": "plugins/nightshift/schemas/aidlc/v1/workstreams.schema.json",
@@ -478,11 +478,11 @@
     },
     {
       "path": "plugins/nightshift/skills/redteam/SKILL.md",
-      "sha256": "6a5829da77037cddfeb0e84bd5afdb9921f186a6a18e4870cec6695652a2e9b9"
+      "sha256": "999a3e3f13b926b3249a0e2ac9c6a5cfb788324f7ec8ebcde63dab919e6c82f1"
     },
     {
       "path": "plugins/nightshift/skills/redteam/references/review-protocol.md",
-      "sha256": "dd2609a32a9c975b2652022f5c477155b21a1fb11963e54ac2859d0bd5a17d02"
+      "sha256": "413468d97f0af9f1c89274fff431609537dff95dd93a19c5735ae63914b7a370"
     },
     {
       "path": "plugins/nightshift/skills/release-gate/SKILL.md",
@@ -602,7 +602,7 @@
     },
     {
       "path": "schemas/aidlc/v1/review.schema.json",
-      "sha256": "34b757f0c726bc82b8b93ac8ee5c2a617901e72674fe5666396d3f7f78f21eaf"
+      "sha256": "27629ce2ecc67336f447ce3826f192d2056ab620e10e20ddc67803bdd2b993a0"
     },
     {
       "path": "schemas/aidlc/v1/workstreams.schema.json",

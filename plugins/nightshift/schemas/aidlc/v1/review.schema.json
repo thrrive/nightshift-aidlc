@@ -86,7 +86,7 @@
     "lenses": {
       "type": "array",
       "minItems": 5,
-      "maxItems": 5,
+      "maxItems": 6,
       "allOf": [
         {"contains": {"properties": {"id": {"const": "requirements-correctness"}}}},
         {"contains": {"properties": {"id": {"const": "architecture-security"}}}},
@@ -105,7 +105,8 @@
               "architecture-security",
               "tests-oracles",
               "delivery-operations",
-              "adversarial-lifecycle"
+              "adversarial-lifecycle",
+              "product-experience"
             ]
           },
           "status": {
@@ -161,7 +162,8 @@
               "architecture-security",
               "tests-oracles",
               "delivery-operations",
-              "adversarial-lifecycle"
+              "adversarial-lifecycle",
+              "product-experience"
             ]
           },
           "locus": {"type": "string", "minLength": 1},
@@ -193,6 +195,14 @@
     "note": {"type": "string", "minLength": 1}
   },
   "allOf": [
+    {
+      "if": {"properties": {"stage": {"const": "redteam"}}, "required": ["stage"]},
+      "then": {
+        "properties": {
+          "lenses": {"contains": {"properties": {"id": {"const": "product-experience"}}}}
+        }
+      }
+    },
     {
       "if": {"properties": {"decision": {"const": "PASS"}}, "required": ["decision"]},
       "then": {

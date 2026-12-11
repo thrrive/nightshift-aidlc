@@ -19,8 +19,10 @@ decision rules.
    `CONDITIONAL` record with `needs_human` rather than reviewing an inferred subject.
 2. Extract the core claims that must hold for the plan to satisfy `mission.done_when`. Name each
    claim's boundary and required proof; do not treat plan prose as its own evidence.
-3. Run the five independent lenses in the protocol. Use fresh context or reviewer fan-out when the
-   host supports it, but never claim independence that did not occur.
+3. Run the six independent lenses in the protocol: the five shared review lenses plus
+   `product-experience`, which checks product fit and keeps the UX as simple as the ask allows. Use
+   fresh context or reviewer fan-out when the host supports it, but never claim independence that
+   did not occur.
 4. Challenge every `validation_matrix` row separately. Require host-observed evidence for the
    deterministic regression and acceptance rows, and an explicit code- and artifact-bound argument
    for the three reasoning rows. Record caveats and leave unavailable proof unproven.
@@ -35,7 +37,8 @@ decision rules.
 
 - `PASS` → return `advance`; `frame` may present the plan for human approval.
 - `REQUEST_CHANGES` → return `rewind` to `blueprint` for design/boundary failures or `plan` for
-  sequencing, scope, rollout, or proof gaps.
+  sequencing, scope, rollout, or proof gaps. Unneeded product scope and over-budget UX go to
+  `plan`; a new surface or pattern where an existing one fits goes to `blueprint`.
 - `CONDITIONAL` → return `needs_human` with the missing evidence or accepted residual stated
   precisely.
 
