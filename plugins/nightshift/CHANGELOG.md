@@ -2,6 +2,13 @@
 
 All notable package changes are recorded here. Releases follow semantic versioning.
 
+## 1.0.0-rc.15
+
+- Add a sixth plan red-team lens, `product-experience`, with product and UX guardrails: the plan
+  must trace to the ask, scope beyond it is cut, existing flows stay unchanged, and new screens,
+  modes, commands, and settings stay within a bounded complexity budget. Red-team review records
+  must carry the lens; self-review and change-review records are unchanged.
+
 ## 1.0.0-rc.14
 
 - Make the Intake approval presentation unambiguous: show a concise framing summary, the complete

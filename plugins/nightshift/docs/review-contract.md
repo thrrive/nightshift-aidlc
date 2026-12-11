@@ -21,7 +21,8 @@ can resolve them. A review of an unknown or moving subject is `CONDITIONAL`, nev
 
 ## Independent lenses
 
-Every review covers these five lenses. Independence means a deliberate second perspective, not
+Every review covers these five lenses; a `redteam` plan review also covers a sixth,
+`product-experience`. Independence means a deliberate second perspective, not
 necessarily five model calls. A host may assign lenses to fresh-context agents or different model
 families; a single capable reviewer may run them separately when fan-out is unavailable.
 
@@ -46,6 +47,9 @@ missing dimension, unrecorded caveat, or unavailable deterministic check is `UNP
 4. `delivery-operations` — checks, observability, migration order, rollback, and release behavior.
 5. `adversarial-lifecycle` — partial failure, concurrency, hostile inputs, and regressions caused by
    remediation itself.
+6. `product-experience` (`redteam` only) — fit to the ask, scope beyond it, unchanged existing
+   flows, and a bounded UX complexity budget. The red-team skill's review protocol holds the full
+   guardrails.
 
 Mark a lens `partial`, `failed`, or `not-applicable` explicitly. Do not turn a missing reviewer,
 tool error, empty response, or malformed response into clean evidence.
