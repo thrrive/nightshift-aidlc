@@ -53,7 +53,7 @@ def check_readme_skill_map() -> None:
 
 
 def check_commands() -> None:
-    expected = {"aidlc", "build", "frame", "intake", "land", "missions", "verify", "workflow"}
+    expected = {"aidlc", "build", "frame", "intake", "land", "missions", "self-review", "verify", "workflow"}
     commands = {path.stem: path for path in (PLUGIN / "commands").glob("*.md")}
     if set(commands) != expected:
         raise ValueError(f"command wrappers disagree: {sorted(commands)}")

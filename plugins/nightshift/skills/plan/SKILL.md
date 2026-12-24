@@ -15,6 +15,13 @@ missing input.
 - Describe **behavior and components**, not exact file edits or function signatures.
 - Default to **one PR per goal**. Split only for a multi-step release, dependency ordering,
   atomic-rollout risk, or an explicit user request — and say why.
+- Slice the work vertically. Each step or PR delivers one narrow behavior through every layer it
+  needs, can be verified on its own, and is small enough for one agent session. Put enabling
+  refactors first. Sequence a mechanical change with wide reach as add, migrate, remove, instead
+  of forcing it into one slice.
+- Name the boundaries where new behavior will be tested, and state the expected size of the change
+  (files and rough lines). A plan that cannot be sized is not ready; a build that far exceeds its
+  size is a signal to rewind, not to continue.
 - Make **Verification** concrete: choose browser, API, CLI, library, or a justified custom shape and
   state the observable result that proves the change. This is the contract `verify` checks; prefer
   repo-owned checks and specs.

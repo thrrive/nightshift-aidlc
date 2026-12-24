@@ -37,7 +37,7 @@ the work. Do **not** edit product code, commit, push, or open PRs.
 5. **Vagueness check.** If you cannot write concrete `done_when` conditions because the request
    is ambiguous (unclear surface, undefined acceptance, multiple plausible scopes), return
    `needs_human` with **2–3 sharp, specific** questions — not an open-ended "tell me more".
-   Prefer questions a one-line answer resolves.
+   Give each the answer you recommend, worded so a "yes" accepts it.
 
 6. When hierarchical execution is available, derive a bounded ordered `subtask_plan` after the
    mission is clear. Each child needs an id, goal, observable `done_when`, and dependencies only

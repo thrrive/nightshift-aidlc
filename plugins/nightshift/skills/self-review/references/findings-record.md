@@ -15,6 +15,15 @@ and `reviewed_subject.kind` to `revision-diff`.
   behavior require `executed` or `behavior-sensitive` proof.
 - Set `proof_ceiling` to the strongest state the observed evidence can support, never the desired
   verdict.
+- Write each finding for a reader who has not seen the diff. In `text`, say in plain words what
+  the code does today, what goes wrong and when, and what it costs to leave it. In `remediation`,
+  say the specific fix. Cite the file and line in `locus`. A finding that names only a concern is
+  incomplete.
+- For `test-validity`, look for tests that cannot fail for the right reason: an expected value
+  recomputed the way the code computes it, a mock of an internal collaborator or private function,
+  a mock that returns something the real dependency never would, and tests written in bulk against
+  the shape of the code instead of one behavior at a time. Name the defect each important test
+  would catch; a test with no such defect is a finding.
 - Use stable finding IDs across implementation/review rounds. A fixed finding retains its original
   text and evidence, records the remediation, and names the revision in `verified_on`.
 - Put accepted uncertainty in `residual_risks`. A high or blocking accepted risk requires human

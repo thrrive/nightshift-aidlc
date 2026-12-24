@@ -15,6 +15,9 @@ Copy the mission's exact `done_state` and list the observable conditions that pr
 Give ordered steps. Name the component and behavioral change in each step; leave exact function
 signatures and speculative file edits to implementation.
 
+Order the steps as vertical slices: each delivers one narrow behavior end to end and can be
+verified alone. State the expected size of the whole change in files and rough lines.
+
 ## Components affected
 
 Name only the affected surfaces: web, API, worker, database, mobile, infrastructure, or other.
@@ -54,7 +57,8 @@ List the two to four most important failure modes and their mitigations.
 
 ## Test strategy
 
-State what runs before commit and what CI must pass.
+State what runs before commit and what CI must pass. Name the boundaries where new behavior is
+tested first, and what each test would catch.
 
 ## Definition of done
 

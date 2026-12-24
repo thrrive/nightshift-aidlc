@@ -27,12 +27,11 @@ the `aidlc` orchestrator route the next major phase.
    than one round of questions. Skip this round only when scope and acceptance are already
    unambiguous.
    - **When an operator is present (a command-line / interactive session):** put the questions to
-     the user directly and wait for the answers before continuing. Keep them sharp — 2–4 questions
-     a one-line answer resolves, each grounded in what investigate found (name the real files and
-     surfaces), never an open-ended "tell me more". Fold the answers into the requirements, then
-     proceed.
-   - **When no operator can answer (headless run):** do not block. Proceed under the most
-     reasonable interpretation, record both the questions and the assumptions you chose in the
+     the user as one numbered round and wait. Ask only decisions; look up every fact yourself.
+     Give each question the answer you recommend, worded so "yes" accepts it, and ground it in
+     what investigate found. Fold the answers into the requirements, then proceed.
+   - **When no operator can answer (headless run):** do not block. Take the recommended
+     answers, record both the questions and the assumptions you chose in the
      investigation output, and carry them in the handoff `note`/`blockers` so a human can correct
      course at the plan-approval gate.
    If a genuinely blocking unknown remains that you cannot answer or reasonably assume, return

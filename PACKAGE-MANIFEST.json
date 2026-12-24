@@ -6,7 +6,7 @@
     },
     {
       "path": ".claude-plugin/marketplace.json",
-      "sha256": "f9c7e391cf1247f37f6b7fc181455347dc5aa9fd27478479f54395e2007b7d70"
+      "sha256": "3fb5d0aca78866a690a6bb0189a42e4115ad45ca33725d945a54056aef96b43f"
     },
     {
       "path": ".github/workflows/package.yml",
@@ -18,7 +18,7 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "1135edab937dc4ceffed425c79de93d16c51ac74d8ba70ad6b5aa859e755c877"
+      "sha256": "493f8636c80b8943818842e4c3e4f673d32414331047bad7453bad63bd0b89b7"
     },
     {
       "path": "COMPATIBILITY.md",
@@ -34,7 +34,7 @@
     },
     {
       "path": "INSTALL.md",
-      "sha256": "29fc29b5f70da018cf0fc8463843c674f5947594fc98791dd576ee907e9a696c"
+      "sha256": "e0a05db9fe05a84a6943f4ed4504662935c3a69b32a33ec11ef8680cfa04cedb"
     },
     {
       "path": "LICENSE",
@@ -46,7 +46,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "7784520bfba26e652dc5015f18da3d65853a1cd5b7c078888c05fe6517a488e5"
+      "sha256": "d50eb8facc168592a804fba614d2173513cf4bba8b938abd7898b4ccd47acc74"
     },
     {
       "path": "SECURITY.md",
@@ -126,15 +126,15 @@
     },
     {
       "path": "plugins/nightshift/.claude-plugin/plugin.json",
-      "sha256": "c16a70dcf34fb70cdf52259ed2302e52bcab6579d49991c25dea2c2d0f6ed63f"
+      "sha256": "04cb27f003239aec5c011bec4ac52d8e43da12b9d9b1d612cc09306e52e38d6e"
     },
     {
       "path": "plugins/nightshift/.codex-plugin/plugin.json",
-      "sha256": "997fecdba246da9789a4ec2228eb53bd8b969178e0d3a5a02954645fceba9ea6"
+      "sha256": "5b192577addb7234cfb2b42833899bb26295268562f2cd3e765877921963b465"
     },
     {
       "path": "plugins/nightshift/CHANGELOG.md",
-      "sha256": "1135edab937dc4ceffed425c79de93d16c51ac74d8ba70ad6b5aa859e755c877"
+      "sha256": "493f8636c80b8943818842e4c3e4f673d32414331047bad7453bad63bd0b89b7"
     },
     {
       "path": "plugins/nightshift/COMPATIBILITY.md",
@@ -150,7 +150,7 @@
     },
     {
       "path": "plugins/nightshift/INSTALL.md",
-      "sha256": "29fc29b5f70da018cf0fc8463843c674f5947594fc98791dd576ee907e9a696c"
+      "sha256": "e0a05db9fe05a84a6943f4ed4504662935c3a69b32a33ec11ef8680cfa04cedb"
     },
     {
       "path": "plugins/nightshift/LICENSE",
@@ -162,7 +162,7 @@
     },
     {
       "path": "plugins/nightshift/README.md",
-      "sha256": "7784520bfba26e652dc5015f18da3d65853a1cd5b7c078888c05fe6517a488e5"
+      "sha256": "d50eb8facc168592a804fba614d2173513cf4bba8b938abd7898b4ccd47acc74"
     },
     {
       "path": "plugins/nightshift/SECURITY.md",
@@ -191,6 +191,10 @@
     {
       "path": "plugins/nightshift/commands/missions.md",
       "sha256": "601ce47a8285996e812a033617f1d1aff93148cbe8b9da826dfc5b5321bec8bc"
+    },
+    {
+      "path": "plugins/nightshift/commands/self-review.md",
+      "sha256": "03bd43a4588539e8977270b3a5cd92793766b453f89a37999544a198d1cb9162"
     },
     {
       "path": "plugins/nightshift/commands/verify.md",
@@ -442,19 +446,19 @@
     },
     {
       "path": "plugins/nightshift/skills/frame/SKILL.md",
-      "sha256": "3e42dedadf177045b08ba42321dfe96e0a4e43fa4eb2c05aa563f86ec78a1c40"
+      "sha256": "35c6fac150e3c387490dab99385ad1be1bc68c834297a02a515f0c2a1c72851c"
     },
     {
       "path": "plugins/nightshift/skills/implement/SKILL.md",
-      "sha256": "8b9dce805ab3f459a13add1d6dcdcf22a748f1914d3402db650cf83efe4a4a6c"
+      "sha256": "7c6d6cf51b7efd20fa2342bcd90a321653463f9ba2675299196de13ff221a72c"
     },
     {
       "path": "plugins/nightshift/skills/intake/SKILL.md",
-      "sha256": "e9f8a9d6d9f85a250bdb5658ac2d8fecdd84ff0d545eb7da0a7842e2b59251ad"
+      "sha256": "cc84ca8d8a0604cc00db4609c99185c4a382341055498921cb812455678dea09"
     },
     {
       "path": "plugins/nightshift/skills/investigate/SKILL.md",
-      "sha256": "24b0754be5db0b6c247acef2efdc6d32c8811000054e973fa9b8a2962bccb5f6"
+      "sha256": "00146332c035e486524aec9186098f3d84c9d662d1285f53b1a2deaba830af00"
     },
     {
       "path": "plugins/nightshift/skills/land/SKILL.md",
@@ -466,11 +470,11 @@
     },
     {
       "path": "plugins/nightshift/skills/plan/SKILL.md",
-      "sha256": "67177463ee2ca5fe001ee354be71e75960acb3295263546e519794084d56d804"
+      "sha256": "e0251cc6c0d6f0a5162bdf856d75f60fc05ad0f39f23fcea1c42b188dfa745e5"
     },
     {
       "path": "plugins/nightshift/skills/plan/references/plan-template.md",
-      "sha256": "6fc0a5d75dbc4bfa199b5d9fb923eab428c111c8e34c85b9ead042b55bad34d6"
+      "sha256": "163baead5814dce539df1ccad58fd84b1a7c144643d70bd2ac9c6c9197f977ab"
     },
     {
       "path": "plugins/nightshift/skills/pr-drive/SKILL.md",
@@ -490,11 +494,11 @@
     },
     {
       "path": "plugins/nightshift/skills/self-review/SKILL.md",
-      "sha256": "43c6b3ef2558052c8a5dc65a761766ac25f11a94d9f8ce8b0b808d6241ddd6ce"
+      "sha256": "bd10cd2277d3ca897cf5515e7a2abac102085d25e8a1be8509991c701634e548"
     },
     {
       "path": "plugins/nightshift/skills/self-review/references/findings-record.md",
-      "sha256": "a3609087607a34b5fe2406f833907a379102e23686fff0cfa42cd07b2bee8494"
+      "sha256": "9d2e327f7600b8e9d6a4b656c9bad37196e1183060a10d74b6b9e0e393d0319b"
     },
     {
       "path": "plugins/nightshift/skills/verify/SKILL.md",
@@ -658,7 +662,7 @@
     },
     {
       "path": "scripts/check_package.py",
-      "sha256": "bf26a535c1dccf1e089ea61bd5f5ab61c3d575e46e09f8d7264cbdb4cd95118d"
+      "sha256": "32b30eb561914ee8c7a6f44cff2591d13dca2172b8847a0084927b3bf5677a08"
     },
     {
       "path": "scripts/check_schemas.py",

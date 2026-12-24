@@ -26,7 +26,12 @@ Build the factual ground the rest of `frame` stands on. Read widely, change noth
   naming, data-access patterns, security/isolation rules, framework/runtime version limits,
   test conventions. Read the repo's own guidance files (e.g. `CLAUDE.md`, `README`,
   `ARCHITECTURE`) and honor them.
-- **Open questions** — anything genuinely ambiguous or risky that design needs settled. Mark
+- **Shared vocabulary and past decisions** — when the target keeps a glossary or decision records,
+  read them. Use its terms in every artifact and treat a recorded decision as a constraint; if the
+  change must overturn one, raise that as a blocking question instead of quietly diverging.
+- **Open questions** — anything genuinely ambiguous or risky that design needs settled. Never list
+  a fact you could establish by reading the repository or its platform. Give each question the
+  answer you recommend and why, so a "yes" settles it. Mark
   which are blocking (only the user can answer) vs. resolvable during design. Phrase each blocking
   question so a one-line answer resolves it and tie it to the concrete surface it concerns (the
   real file, table, or screen) — these are the questions `frame` puts to the user before designing,
