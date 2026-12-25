@@ -2,6 +2,19 @@
 
 All notable package changes are recorded here. Releases follow semantic versioning.
 
+## 1.0.0-rc.16
+
+- Implement writes the least new code that delivers the plan: an ordered reuse check before
+  writing, a failing test first for new logic, a marker for deliberate shortcuts, and a handoff
+  that closes with what was left out, not checked, and at risk.
+- Self-review reads the code a diff connects to and asks whether every added line is needed.
+  Findings state what the code does, what goes wrong, the fix, and the cost of leaving it.
+- Plans slice work vertically, name test boundaries, and state an expected size.
+- Clarifying questions go out as one numbered round, each with a recommended answer a "yes"
+  accepts; a headless run records the recommended answers as assumptions. Investigate honours a
+  target's glossary and decision records.
+- New `/self-review` command reviews any diff, branch, or pull request without a mission.
+
 ## 1.0.0-rc.15
 
 - Add a sixth plan red-team lens, `product-experience`, with product and UX guardrails: the plan
